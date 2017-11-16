@@ -1,4 +1,4 @@
-# Directly Coupled
+## Directly Coupled
 | Position | Variable | Position | Variable |
 |:----------:|:-------------:|:-------------:|:-------------:|
 | 1 |  Vpanels | 11 | +Z Panel Current |
@@ -12,7 +12,7 @@
 | 9 | +Y Panel Current | 19 | Battery Accumulated Current |
 | 10 | -Y Panel Current |
 
-# VLDO
+## VLDO
 | Position | Variable | Position | Variable |
 |:----------:|:-------------:|:-------------:|:-------------:|
 | 1 |  Vpanels | 11 | +Z Panel Current |
@@ -26,7 +26,7 @@
 | 9 | +Y Panel Current | 19 | Battery Accumulated Current |
 | 10 | -Y Panel Current |
 
-# MPPT
+## MPPT
 | Position | Variable | Position | Variable |
 |:----------:|:-------------:|:-------------:|:-------------:|
 | 1 |  Vpanels | 11 | +Z Panel Current |
